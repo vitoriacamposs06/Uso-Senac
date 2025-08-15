@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title>
+            Aula 2
+        </title>
+        <meta  charset="utf-8">
+    </head>
+    <body>
+ 
+        <header>
+            <h1>Bem vindo ao meu site</h1>
+            <p>
+                Aprendendo <strong>HTLM</strong> com exemplo
+            </p>
+        </header>
+ 
+        <section>
+            <h2>Sobre mim</h2>
+            <p>Meu nome é <strong>Vitoria </strong>e gosto de programar.</p>
+ 
+            <h1>GM
+            </h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+            <p>
+                Aliquam sit laboriosam dolore ipsum totam ea commodi accusantium, animi, at cum facere nemo.
+            </p>
+            <p>
+                Suscipit excepturi tenetur nesciunt? Deleniti neque adipisci quo.
+            </p>
+        </section>
+ 
+        <article>
+            <h2>Imagem favorita</h2>
+            <img src="the rock.jpg" width="400px" rigth="400px"/>
+                </article>
+ 
+            <footer>
+                <p>Entre em contato: nao.entre.em.contato@gmail.com</p>
+                <p>&copy;sla.com</p>
+            </footer>
+ 
+       
+       
+         
+         
+    </body>
+</html>
